@@ -77,6 +77,7 @@ export default function RecipesScreen() {
             <Divider />
           </>
         }
+        ListFooterComponent={<View style={commonStyles.footer}></View>}
         data={filteredRecipes}
         renderItem={({ item }) => (
           <RecipeCard
@@ -92,8 +93,6 @@ export default function RecipesScreen() {
           <Text style={commonStyles.text}>No recipes found.</Text>
         }
       />
-
-      <View style={commonStyles.footer} />
     </View>
   );
 }

@@ -48,6 +48,7 @@ export default function HomeScreen() {
             </View>
           </View>
         }
+        ListFooterComponent={<View style={commonStyles.footer}></View>}
         data={recipesArr}
         renderItem={({ item }) => (
           <RecipeCard
@@ -60,7 +61,6 @@ export default function HomeScreen() {
         )}
         keyExtractor={(recipe) => recipe.id.toString()}
       />
-      <View style={commonStyles.footer}></View>
     </View>
   );
 }
