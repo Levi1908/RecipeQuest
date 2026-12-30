@@ -1,7 +1,8 @@
 import { LogoutButton } from "@/components/Buttons/LogoutButton";
-import MyLikes from "@/components/Profile/my-likes";
-import MyRecipes from "@/components/Profile/my-recipes";
-import ShoppingList from "@/components/Profile/shopping-list";
+import MyLikes from "@/components/Profile/MyLikes";
+import MyRecipes from "@/components/Profile/MyRecipes";
+import ProfileCard from "@/components/Profile/ProfileCard";
+import ShoppingList from "@/components/Profile/ShoppingList";
 import { useState } from "react";
 import { Pressable, ScrollView, Text, View } from "react-native";
 import { commonStyles } from "../../styles/commonStyles";
@@ -13,6 +14,9 @@ export default function ProfileScreen() {
   return (
     <ScrollView style={commonStyles.screen}>
       <Text style={commonStyles.heading}>Profile</Text>
+
+      <ProfileCard />
+
       <View style={commonStyles.profileTabs}>
         <Pressable
           style={[

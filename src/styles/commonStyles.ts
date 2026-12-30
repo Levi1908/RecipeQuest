@@ -380,4 +380,35 @@ export const commonStyles = StyleSheet.create({
   profileTabTextActive: {
     color: Colors.surface,
   },
+
+  profileCard: {
+    backgroundColor: Colors.surface,
+    borderRadius: Radius.large,
+    padding: Spacing.md,
+    marginBottom: Spacing.lg,
+    flexDirection: "row",
+    alignItems: "center",
+    gap: Spacing.md,
+    borderWidth: 1,
+    borderColor: Colors.border,
+  },
+
+  profileAvatar: {
+    width: 64,
+    height: 64,
+    borderRadius: Radius.round,
+    backgroundColor: Colors.primaryLight,
+    alignItems: "center",
+    justifyContent: "center",
+  },
+
+  profileAvatarText: {
+    fontSize: 30,
+  },
+
+  profileDisplayName: {
+    fontSize: FontSizes.large,
+    fontWeight: "600",
+    color: Colors.text,
+  },
 });
