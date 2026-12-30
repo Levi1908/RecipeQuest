@@ -31,7 +31,7 @@ export default function HomeScreen() {
       <FlatList
         ListHeaderComponent={
           <View>
-            <Text style={commonStyles.heading}>Ontdek nieuwe recepten!</Text>
+            <Text style={commonStyles.heading}>Discover new recipes!</Text>
 
             <View style={commonStyles.card}>
               <Text style={commonStyles.sectionTitle}>Discover recipes</Text>

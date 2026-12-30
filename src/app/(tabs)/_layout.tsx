@@ -30,7 +30,7 @@ export default function TabsLayout() {
         <Tabs.Screen
           name="index"
           options={{
-            title: "Ontdekken",
+            title: "Discover",
             tabBarIcon: ({ focused, size }) => (
               <Ionicons
                 name="home"
@@ -44,7 +44,7 @@ export default function TabsLayout() {
         <Tabs.Screen
           name="recipes"
           options={{
-            title: "Recepten",
+            title: "Recipes",
             tabBarIcon: ({ focused, size }) => (
               <Ionicons
                 name="book"
@@ -58,7 +58,7 @@ export default function TabsLayout() {
         <Tabs.Screen
           name="profile"
           options={{
-            title: "profile",
+            title: "Profile",
             tabBarIcon: ({ focused, size }) => (
               <Ionicons
                 name="person-circle-outline"

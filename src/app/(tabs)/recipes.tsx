@@ -54,7 +54,7 @@ export default function RecipesScreen() {
       <FlatList
         ListHeaderComponent={
           <>
-            <Text style={commonStyles.heading}>Recepten</Text>
+            <Text style={commonStyles.heading}>Recipes</Text>
             <NewRecipeButton />
             <Divider />
 
