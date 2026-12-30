@@ -1,0 +1,389 @@
+// Shared buttons, cards, inputs, screen layours
+import { StyleSheet } from "react-native";
+import { Colors, Spacing, FontSizes, Radius } from "../constants/theme";
+export const commonStyles = StyleSheet.create({
+
+  // Screen layout
+  screen: {
+    flex: 1,
+    backgroundColor: Colors.background,
+    padding: Spacing.md,
+    paddingTop: Spacing.xxl,
+    paddingBottom: 0, // So the content isn't hidden behind the nav
+  },
+  footer:{
+    backgroundColor: Colors.background,
+    height:100
+  },
+
+  // Headings
+  heading: {
+    fontSize: FontSizes.heading,
+    fontWeight: "bold",
+    color: Colors.primary,
+    marginBottom: Spacing.md,
+  },
+
+  sectionTitle: {
+    fontSize: FontSizes.large,
+    fontWeight: "bold",
+    color: Colors.text,
+    marginBottom: Spacing.sm,
+  },
+
+  // Cards
+  card: {
+    backgroundColor: Colors.surface,
+    borderRadius: Radius.large,
+    padding: Spacing.md,
+    marginBottom: Spacing.md,
+    borderWidth: 1,
+    borderColor: Colors.border,
+  },
+
+  // ImageCards
+  imageCard: {
+    aspectRatio: 1.4,
+    width: "100%",
+    borderRadius: Radius.large,
+  },
+
+  // Buttons
+  button: {
+    backgroundColor: Colors.primary,
+    padding: Spacing.md,
+    marginBottom: Spacing.lg,
+    borderRadius: Radius.medium,
+    alignItems: "center",
+    justifyContent: "center",
+  },
+  imageButton:{
+    backgroundColor: Colors.primary,
+    padding: Spacing.md,
+    marginRight: Spacing.sm,
+    borderRadius: Radius.medium,
+    alignItems: "center",
+    justifyContent: "center",
+    width: "35%",
+  },
+  removeImageButton: {
+    backgroundColor: Colors.danger,
+    padding: Spacing.md,
+    margin: Spacing.lg,
+    borderRadius: Radius.medium,
+    alignItems: "center",
+    justifyContent: "center",
+  },
+
+  buttonText: {
+    color: Colors.surface,
+    fontSize: FontSizes.medium,
+    fontWeight: "600",
+  },
+
+  secondaryButton: {
+    backgroundColor: Colors.primaryLight,
+    padding: Spacing.md,
+    borderRadius: Radius.medium,
+    alignItems: "center",
+    marginBottom: Spacing.md,
+  },
+
+  secondaryButtonText: {
+    color: Colors.primary,
+    fontSize: FontSizes.medium,
+    fontWeight: "600",
+  },
+
+  backButton:{
+    position: "absolute",
+    top: 50,
+    left: 25,
+    backgroundColor: Colors.surface,
+    borderRadius: Radius.round,
+  },
+
+  favouriteButton:{
+    position: "absolute",
+    bottom: 25,
+    right: 15,
+  },
+  deleteRecipeButton:{
+    backgroundColor: Colors.background,
+    borderColor: Colors.danger,
+  },
+  shoppingListButton:{
+    position: "absolute",
+    bottom: 0,
+    right: 0,
+  },
+
+  checkItemButton:{
+    position: "absolute",
+    bottom: 0,
+    left: 0,
+  },
+  selectionButton: {
+    flexDirection: "row",
+    alignItems: "center",
+    backgroundColor: Colors.background,
+    borderWidth: 1,
+    borderColor: Colors.border,
+    borderRadius: Radius.medium,
+    padding: Spacing.md,
+    marginBottom: Spacing.md,
+    minHeight: 65,
+  },
+  disabledButton: {
+    opacity: 0.6,
+  },
+
+  // Text inputs
+  input: {
+    backgroundColor: Colors.surface,
+    borderWidth: 1,
+    borderColor: Colors.border,
+    borderRadius: Radius.medium,
+    padding: Spacing.md,
+    fontSize: FontSizes.regular,
+    color: Colors.text,
+  },
+
+  // General text
+  text: {
+    fontSize: FontSizes.regular,
+    color: Colors.text,
+  },
+
+  secondaryText: {
+    fontSize: FontSizes.small,
+    color: Colors.textSecondary,
+  },
+  errorText:{
+    position: "absolute",
+    top: 90,
+    left: 25,
+    fontSize: FontSizes.regular,
+    color:Colors.danger
+  },
+  confirmationText:{
+    fontSize: FontSizes.regular,
+    color:Colors.success,
+  },
+
+  shoppingListText: {
+    fontSize: FontSizes.regular,
+    color: Colors.text,
+    left: 25
+  },
+
+  // Layout helpers
+  row: {
+    flexDirection: "row",
+    alignItems: "center",
+  },
+
+  centered: {
+    justifyContent: "center",
+    alignItems: "center",
+  },
+  divider: {
+    height: 1,
+    backgroundColor: Colors.border,
+    marginBottom: Spacing.md,
+    marginTop: Spacing.md,
+  },
+  reminderContainer: {
+    backgroundColor: Colors.surface,
+    borderRadius: Radius.large,
+    padding: Spacing.md,
+    marginBottom: Spacing.md,
+    borderWidth: 1,
+    borderColor: Colors.border,
+  },
+
+  reminderTitle: {
+      fontSize: FontSizes.medium,
+      fontWeight: "600",
+      color: Colors.text,
+      marginBottom: Spacing.xs,
+  },
+
+  reminderDescription: {
+      fontSize: FontSizes.small,
+      color: Colors.textSecondary,
+      marginBottom: Spacing.md,
+  },
+
+  reminderOption: {
+      backgroundColor: Colors.background,
+      borderRadius: Radius.medium,
+      padding: Spacing.md,
+      marginBottom: Spacing.sm,
+  },
+
+  reminderOptionText: {
+      fontSize: FontSizes.regular,
+      color: Colors.text,
+  },
+
+  reminderButton: {
+      backgroundColor: Colors.primary,
+      borderRadius: Radius.medium,
+      padding: Spacing.md,
+      alignItems: "center",
+      marginTop: Spacing.sm,
+  },
+
+  reminderButtonText: {
+      color: Colors.surface,
+      fontSize: FontSizes.medium,
+      fontWeight: "600",
+  },
+  filterContainer: {
+  flexDirection: "row",
+  flexWrap: "wrap",
+  gap: Spacing.sm,
+  marginBottom: Spacing.md,
+  },
+
+  filterOption: {
+    backgroundColor: Colors.surface,
+    borderWidth: 1,
+    borderColor: Colors.border,
+    borderRadius: Radius.round,
+    paddingVertical: Spacing.sm,
+    paddingHorizontal: Spacing.md,
+  },
+
+  filterOptionSelected: {
+    backgroundColor: Colors.primary,
+    borderColor: Colors.primary,
+  },
+
+  filterOptionText: {
+    color: Colors.text,
+    fontSize: FontSizes.regular,
+  },
+
+  filterOptionTextSelected: {
+    color: Colors.surface,
+  },
+  filterButton: {
+  flexDirection: "row",
+  justifyContent: "space-between",
+  alignItems: "center",
+  backgroundColor: Colors.primary,
+  padding: Spacing.md,
+  borderRadius: Radius.medium,
+  marginBottom: Spacing.md,
+  marginTop: Spacing.md,
+  },
+
+  filterButtonText: {
+    color: Colors.surface,
+    fontSize: FontSizes.regular,
+    fontWeight: "600",
+  },
+
+  filterPanel: {
+    backgroundColor: Colors.surface,
+    borderWidth: 1,
+    borderColor: Colors.border,
+    borderRadius: Radius.medium,
+    padding: Spacing.md,
+    marginBottom: Spacing.md,
+  },
+
+  categoryDropdown: {
+    flexDirection: "row",
+    justifyContent: "space-between",
+    alignItems: "center",
+    borderWidth: 1,
+    borderColor: Colors.border,
+    borderRadius: Radius.small,
+    padding: Spacing.md,
+    marginTop: Spacing.sm,
+    marginBottom: Spacing.sm,
+  },
+
+  categoryList: {
+    borderWidth: 1,
+    borderColor: Colors.border,
+    borderRadius: Radius.small,
+    marginBottom: Spacing.md,
+  },
+
+  categoryOption: {
+    padding: Spacing.md,
+    borderBottomWidth: 1,
+    borderBottomColor: Colors.border,
+  },
+
+  selectedCategoryText: {
+    color: Colors.primary,
+    fontWeight: "700",
+  },
+
+  clearFiltersText: {
+    color: Colors.danger,
+    fontSize: FontSizes.regular,
+    marginTop: Spacing.sm,
+  },
+  cookingTimeContainer: {
+  marginTop: Spacing.md,
+  },
+
+  cookingTimeHeader: {
+    flexDirection: "row",
+    justifyContent: "space-between",
+    alignItems: "center",
+  },
+
+  cookingTimeValue: {
+    color: Colors.primary,
+    fontWeight: "600",
+    fontSize: FontSizes.regular,
+  },
+
+  slider: {
+    width: "100%",
+    height: 40,
+  },
+
+  sliderLabels: {
+    flexDirection: "row",
+    justifyContent: "space-between",
+  },
+  profileTabs: {
+  flexDirection: "row",
+  backgroundColor: Colors.primaryLight,
+  borderRadius: Radius.medium,
+  padding: Spacing.xs,
+  marginBottom: Spacing.lg,
+  },
+
+  profileTab: {
+    flex: 1,
+    alignItems: "center",
+    justifyContent: "center",
+    paddingVertical: Spacing.md,
+    paddingHorizontal: Spacing.xs,
+    borderRadius: Radius.small,
+  },
+
+  profileTabActive: {
+    backgroundColor: Colors.primary,
+  },
+
+  profileTabText: {
+    color: Colors.text,
+    fontSize: FontSizes.small,
+    fontWeight: "600",
+    textAlign: "center",
+  },
+
+  profileTabTextActive: {
+    color: Colors.surface,
+  },
+});
