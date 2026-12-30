@@ -1,22 +1,36 @@
 import { ShoppingListContext } from "@/contexts/ShoppingListContext";
 import { commonStyles } from "@/styles/commonStyles";
 import { ShoppingListProps } from "@/types/types";
-import Ionicons from "@expo/vector-icons/Ionicons"
+import { Ionicons } from "@expo/vector-icons";
 import { useContext } from "react";
-import { Pressable } from "react-native"
+import { Pressable, Text } from "react-native";
 
-export const AddToShoppingListButton = (ingredient: ShoppingListProps) =>{
-    const { shoppingList, toggleIngredient } = useContext(ShoppingListContext);
-    const isInList = shoppingList.some(item => item.name === ingredient.ingredient.name);
+export const AddToShoppingListButton = (ingredient: ShoppingListProps) => {
+  const { shoppingList, toggleIngredient } = useContext(ShoppingListContext);
 
-    return(
-    <Pressable style={commonStyles.shoppingListButton}
-        onPress={() => toggleIngredient(ingredient.ingredient)}>
-        {isInList ? 
-        <Ionicons name="add-circle" size={20}/>
-        :
-        <Ionicons name="add-circle-outline" size={20}/>
-        }
+  const isInList = shoppingList.includes(ingredient.ingredient);
+
+  return (
+    <Pressable
+      style={[
+        commonStyles.shoppingListButton,
+        isInList && commonStyles.shoppingListButtonAdded,
+      ]}
+      onPress={() => toggleIngredient(ingredient.ingredient)}
+    >
+      <Ionicons
+        name={isInList ? "checkmark" : "add"}
+        size={18}
+        color={isInList ? "#FFFFFF" : "#244B3C"}
+      />
+      <Text
+        style={[
+          commonStyles.shoppingListButtonText,
+          isInList && commonStyles.shoppingListButtonTextAdded,
+        ]}
+      >
+        {isInList ? "Added" : "Add"}
+      </Text>
     </Pressable>
-    );
-}
+  );
+};

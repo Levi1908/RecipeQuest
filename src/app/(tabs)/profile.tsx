@@ -16,6 +16,7 @@ export default function ProfileScreen() {
       <Text style={commonStyles.heading}>Profile</Text>
 
       <ProfileCard />
+      <LogoutButton />
 
       <View style={commonStyles.profileTabs}>
         <Pressable
@@ -74,7 +75,6 @@ export default function ProfileScreen() {
       {activeTab === "likes" && <MyLikes />}
       {activeTab === "shopping" && <ShoppingList />}
 
-      <LogoutButton />
       <View style={commonStyles.footer}></View>
     </ScrollView>
   );

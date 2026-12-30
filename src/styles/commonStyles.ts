@@ -106,11 +106,6 @@ export const commonStyles = StyleSheet.create({
     backgroundColor: Colors.background,
     borderColor: Colors.danger,
   },
-  shoppingListButton: {
-    position: "absolute",
-    bottom: 0,
-    right: 0,
-  },
 
   checkItemButton: {
     position: "absolute",
@@ -166,9 +161,9 @@ export const commonStyles = StyleSheet.create({
   },
 
   shoppingListText: {
-    fontSize: FontSizes.regular,
+    fontSize: FontSizes.medium,
+    fontWeight: "600",
     color: Colors.text,
-    left: 25,
   },
 
   // Layout helpers
@@ -410,5 +405,157 @@ export const commonStyles = StyleSheet.create({
     fontSize: FontSizes.large,
     fontWeight: "600",
     color: Colors.text,
+  },
+
+  ingredientList: {
+    gap: Spacing.sm,
+    marginBottom: Spacing.md,
+  },
+
+  ingredientItem: {
+    backgroundColor: Colors.surface,
+    borderRadius: Radius.medium,
+    borderWidth: 1,
+    borderColor: Colors.border,
+    padding: Spacing.md,
+    flexDirection: "row",
+    alignItems: "center",
+    justifyContent: "space-between",
+  },
+
+  ingredientInfo: {
+    flex: 1,
+    gap: Spacing.xs,
+    marginRight: Spacing.sm,
+  },
+
+  ingredientName: {
+    fontSize: FontSizes.medium,
+    fontWeight: "600",
+    color: Colors.text,
+  },
+  shoppingListButton: {
+    flexDirection: "row",
+    alignItems: "center",
+    justifyContent: "center",
+    gap: Spacing.xs,
+    backgroundColor: Colors.primaryLight,
+    paddingVertical: Spacing.sm,
+    paddingHorizontal: Spacing.md,
+    borderRadius: Radius.round,
+  },
+
+  shoppingListButtonAdded: {
+    backgroundColor: Colors.primary,
+  },
+
+  shoppingListButtonText: {
+    fontSize: FontSizes.small,
+    fontWeight: "600",
+    color: Colors.primary,
+  },
+
+  shoppingListButtonTextAdded: {
+    color: Colors.surface,
+  },
+  cookingSteps: {
+    gap: Spacing.md,
+    marginBottom: Spacing.md,
+  },
+
+  cookingStep: {
+    flexDirection: "row",
+    alignItems: "flex-start",
+    backgroundColor: Colors.surface,
+    borderRadius: Radius.medium,
+    borderWidth: 1,
+    borderColor: Colors.border,
+    padding: Spacing.md,
+    gap: Spacing.md,
+  },
+
+  stepNumber: {
+    width: 32,
+    height: 32,
+    borderRadius: Radius.round,
+    backgroundColor: Colors.accentLight,
+    alignItems: "center",
+    justifyContent: "center",
+  },
+
+  stepNumberText: {
+    fontSize: FontSizes.medium,
+    fontWeight: "700",
+    color: Colors.accent,
+  },
+
+  stepContent: {
+    flex: 1,
+    gap: Spacing.md,
+  },
+
+  stepText: {
+    fontSize: FontSizes.regular,
+    color: Colors.text,
+    lineHeight: 22,
+  },
+
+  listenButton: {
+    alignSelf: "flex-start",
+    backgroundColor: Colors.primaryLight,
+    paddingVertical: Spacing.sm,
+    paddingHorizontal: Spacing.md,
+    borderRadius: Radius.round,
+  },
+
+  listenButtonText: {
+    fontSize: FontSizes.small,
+    fontWeight: "600",
+    color: Colors.primary,
+  },
+  shoppingList: {
+    gap: Spacing.sm,
+    marginBottom: Spacing.md,
+  },
+
+  shoppingListItem: {
+    flexDirection: "row",
+    alignItems: "center",
+    backgroundColor: Colors.surface,
+    borderRadius: Radius.medium,
+    borderWidth: 1,
+    borderColor: Colors.border,
+    padding: Spacing.md,
+    gap: Spacing.sm,
+  },
+
+  shoppingListInfo: {
+    flex: 1,
+    gap: Spacing.xs,
+  },
+
+  shoppingListAmount: {
+    fontSize: FontSizes.small,
+    color: Colors.textSecondary,
+  },
+
+  shoppingListTextChecked: {
+    textDecorationLine: "line-through",
+    color: Colors.textSecondary,
+  },
+  checkIngredientButton: {
+    width: 26,
+    height: 26,
+    borderRadius: Radius.round,
+    borderWidth: 2,
+    borderColor: Colors.primary,
+    backgroundColor: Colors.surface,
+    alignItems: "center",
+    justifyContent: "center",
+  },
+
+  checkIngredientButtonChecked: {
+    backgroundColor: Colors.primary,
+    borderColor: Colors.primary,
   },
 });
