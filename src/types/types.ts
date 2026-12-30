@@ -3,6 +3,7 @@ export interface RecipeCardProps {
   cookingTime: number;
   image: string;
   recipeId: number;
+  authorName?: string;
 }
 
 export interface RecipeIngredient {
@@ -16,6 +17,7 @@ export interface RecipeIngredient {
 export interface Recipe {
   id: number;
   userId: string;
+  authorName?: string;
   name: string;
   image: string;
   description: string;

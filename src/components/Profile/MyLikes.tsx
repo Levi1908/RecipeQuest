@@ -79,6 +79,7 @@ export default function MyLikes() {
             cookingTime={item.cookingTime}
             image={item.image}
             recipeId={item.id}
+            authorName={item.authorName}
           />
         </View>
       ))}

@@ -558,4 +558,9 @@ export const commonStyles = StyleSheet.create({
     backgroundColor: Colors.primary,
     borderColor: Colors.primary,
   },
+  recipeAuthor: {
+    fontSize: FontSizes.small,
+    color: Colors.textSecondary,
+    marginBottom: Spacing.xs,
+  },
 });

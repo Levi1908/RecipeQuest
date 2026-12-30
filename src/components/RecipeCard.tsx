@@ -8,6 +8,7 @@ export const RecipeCard = ({
   cookingTime,
   image,
   recipeId,
+  authorName,
 }: RecipeCardProps) => {
   return (
     <View style={{ position: "relative" }}>
@@ -22,6 +23,9 @@ export const RecipeCard = ({
           <View style={commonStyles.card}>
             <Image source={{ uri: image }} style={commonStyles.imageCard} />
             <Text style={commonStyles.sectionTitle}>{title}</Text>
+            <Text style={commonStyles.recipeAuthor}>
+              By {authorName || "Unknown author"}
+            </Text>
             <Text style={commonStyles.text}>{cookingTime} minutes</Text>
           </View>
         </Pressable>
