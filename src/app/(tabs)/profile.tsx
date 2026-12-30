@@ -1,20 +1,18 @@
-import { View, Text, ScrollView, Pressable } from "react-native";
-import { commonStyles } from "../../styles/commonStyles";
-import Favourites from "@/components/Profile/favourites";
 import { LogoutButton } from "@/components/Buttons/LogoutButton";
-import ShoppingList from "@/components/Profile/shopping-list";
+import MyLikes from "@/components/Profile/my-likes";
 import MyRecipes from "@/components/Profile/my-recipes";
+import ShoppingList from "@/components/Profile/shopping-list";
 import { useState } from "react";
+import { Pressable, ScrollView, Text, View } from "react-native";
+import { commonStyles } from "../../styles/commonStyles";
 
-type ProfileTab = "recipes" | "favourites" | "shopping";
+type ProfileTab = "recipes" | "likes" | "shopping";
 
-export default function ProfileScreen(){
+export default function ProfileScreen() {
   const [activeTab, setActiveTab] = useState<ProfileTab>("recipes");
   return (
     <ScrollView style={commonStyles.screen}>
-      <Text style={commonStyles.heading}>
-      Profile
-      </Text>
+      <Text style={commonStyles.heading}>Profile</Text>
       <View style={commonStyles.profileTabs}>
         <Pressable
           style={[
@@ -29,24 +27,24 @@ export default function ProfileScreen(){
               activeTab === "recipes" && commonStyles.profileTabTextActive,
             ]}
           >
-            Your recipes
+            My recipes
           </Text>
         </Pressable>
 
         <Pressable
           style={[
             commonStyles.profileTab,
-            activeTab === "favourites" && commonStyles.profileTabActive,
+            activeTab === "likes" && commonStyles.profileTabActive,
           ]}
-          onPress={() => setActiveTab("favourites")}
+          onPress={() => setActiveTab("likes")}
         >
           <Text
             style={[
               commonStyles.profileTabText,
-              activeTab === "favourites" && commonStyles.profileTabTextActive,
+              activeTab === "likes" && commonStyles.profileTabTextActive,
             ]}
           >
-            Favourites
+            My Likes
           </Text>
         </Pressable>
 
@@ -67,13 +65,12 @@ export default function ProfileScreen(){
           </Text>
         </Pressable>
       </View>
-      
 
-      {activeTab === "recipes" && <MyRecipes/>}
-      {activeTab === "favourites" && <Favourites/>}
-      {activeTab === "shopping" && <ShoppingList/>}
+      {activeTab === "recipes" && <MyRecipes />}
+      {activeTab === "likes" && <MyLikes />}
+      {activeTab === "shopping" && <ShoppingList />}
 
-      <LogoutButton/>
+      <LogoutButton />
       <View style={commonStyles.footer}></View>
     </ScrollView>
   );

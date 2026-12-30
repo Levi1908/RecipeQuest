@@ -3,7 +3,7 @@ export interface RecipeCardProps {
   cookingTime: number;
   image: string;
   recipeId: number;
-};
+}
 
 export interface RecipeIngredient {
   id: number;
@@ -26,17 +26,14 @@ export interface Recipe {
   ingredients: RecipeIngredient[];
 }
 
-export interface FavouriteButtonProps{
-  recipeId: number,
+export interface LikeButtonProps {
+  recipe: Recipe;
 }
-export interface LikeButtonProps{
-  recipe: Recipe,
+export interface DeleteRecipeButtonProps {
+  recipeId: number;
 }
-export interface DeleteRecipeButtonProps{
-  recipeId: number,
-}
-export interface ShoppingListProps{
-  ingredient: RecipeIngredient,
+export interface ShoppingListProps {
+  ingredient: RecipeIngredient;
 }
 
 export interface CookingStepsProps {
@@ -48,9 +45,9 @@ export interface RecipeIngredientsProps {
 }
 
 export interface User {
-    id: number;
-    name: string;
-    email: string;
+  id: number;
+  name: string;
+  email: string;
 }
 
 //SUPABASE TYPES
@@ -83,7 +80,7 @@ export interface RecipeRow {
   recipe_steps: RecipeStepRow[];
 }
 
-export interface UploadedImage{
-  filePath: string,
-  publicUrl: string,
+export interface UploadedImage {
+  filePath: string;
+  publicUrl: string;
 }

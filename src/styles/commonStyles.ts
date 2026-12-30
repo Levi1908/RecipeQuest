@@ -1,8 +1,7 @@
 // Shared buttons, cards, inputs, screen layours
 import { StyleSheet } from "react-native";
-import { Colors, Spacing, FontSizes, Radius } from "../constants/theme";
+import { Colors, FontSizes, Radius, Spacing } from "../constants/theme";
 export const commonStyles = StyleSheet.create({
-
   // Screen layout
   screen: {
     flex: 1,
@@ -11,9 +10,9 @@ export const commonStyles = StyleSheet.create({
     paddingTop: Spacing.xxl,
     paddingBottom: 0, // So the content isn't hidden behind the nav
   },
-  footer:{
+  footer: {
     backgroundColor: Colors.background,
-    height:100
+    height: 100,
   },
 
   // Headings
@@ -57,7 +56,7 @@ export const commonStyles = StyleSheet.create({
     alignItems: "center",
     justifyContent: "center",
   },
-  imageButton:{
+  imageButton: {
     backgroundColor: Colors.primary,
     padding: Spacing.md,
     marginRight: Spacing.sm,
@@ -95,7 +94,7 @@ export const commonStyles = StyleSheet.create({
     fontWeight: "600",
   },
 
-  backButton:{
+  backButton: {
     position: "absolute",
     top: 50,
     left: 25,
@@ -103,22 +102,17 @@ export const commonStyles = StyleSheet.create({
     borderRadius: Radius.round,
   },
 
-  favouriteButton:{
-    position: "absolute",
-    bottom: 25,
-    right: 15,
-  },
-  deleteRecipeButton:{
+  deleteRecipeButton: {
     backgroundColor: Colors.background,
     borderColor: Colors.danger,
   },
-  shoppingListButton:{
+  shoppingListButton: {
     position: "absolute",
     bottom: 0,
     right: 0,
   },
 
-  checkItemButton:{
+  checkItemButton: {
     position: "absolute",
     bottom: 0,
     left: 0,
@@ -159,22 +153,22 @@ export const commonStyles = StyleSheet.create({
     fontSize: FontSizes.small,
     color: Colors.textSecondary,
   },
-  errorText:{
+  errorText: {
     position: "absolute",
     top: 90,
     left: 25,
     fontSize: FontSizes.regular,
-    color:Colors.danger
+    color: Colors.danger,
   },
-  confirmationText:{
+  confirmationText: {
     fontSize: FontSizes.regular,
-    color:Colors.success,
+    color: Colors.success,
   },
 
   shoppingListText: {
     fontSize: FontSizes.regular,
     color: Colors.text,
-    left: 25
+    left: 25,
   },
 
   // Layout helpers
@@ -203,48 +197,48 @@ export const commonStyles = StyleSheet.create({
   },
 
   reminderTitle: {
-      fontSize: FontSizes.medium,
-      fontWeight: "600",
-      color: Colors.text,
-      marginBottom: Spacing.xs,
+    fontSize: FontSizes.medium,
+    fontWeight: "600",
+    color: Colors.text,
+    marginBottom: Spacing.xs,
   },
 
   reminderDescription: {
-      fontSize: FontSizes.small,
-      color: Colors.textSecondary,
-      marginBottom: Spacing.md,
+    fontSize: FontSizes.small,
+    color: Colors.textSecondary,
+    marginBottom: Spacing.md,
   },
 
   reminderOption: {
-      backgroundColor: Colors.background,
-      borderRadius: Radius.medium,
-      padding: Spacing.md,
-      marginBottom: Spacing.sm,
+    backgroundColor: Colors.background,
+    borderRadius: Radius.medium,
+    padding: Spacing.md,
+    marginBottom: Spacing.sm,
   },
 
   reminderOptionText: {
-      fontSize: FontSizes.regular,
-      color: Colors.text,
+    fontSize: FontSizes.regular,
+    color: Colors.text,
   },
 
   reminderButton: {
-      backgroundColor: Colors.primary,
-      borderRadius: Radius.medium,
-      padding: Spacing.md,
-      alignItems: "center",
-      marginTop: Spacing.sm,
+    backgroundColor: Colors.primary,
+    borderRadius: Radius.medium,
+    padding: Spacing.md,
+    alignItems: "center",
+    marginTop: Spacing.sm,
   },
 
   reminderButtonText: {
-      color: Colors.surface,
-      fontSize: FontSizes.medium,
-      fontWeight: "600",
+    color: Colors.surface,
+    fontSize: FontSizes.medium,
+    fontWeight: "600",
   },
   filterContainer: {
-  flexDirection: "row",
-  flexWrap: "wrap",
-  gap: Spacing.sm,
-  marginBottom: Spacing.md,
+    flexDirection: "row",
+    flexWrap: "wrap",
+    gap: Spacing.sm,
+    marginBottom: Spacing.md,
   },
 
   filterOption: {
@@ -270,14 +264,14 @@ export const commonStyles = StyleSheet.create({
     color: Colors.surface,
   },
   filterButton: {
-  flexDirection: "row",
-  justifyContent: "space-between",
-  alignItems: "center",
-  backgroundColor: Colors.primary,
-  padding: Spacing.md,
-  borderRadius: Radius.medium,
-  marginBottom: Spacing.md,
-  marginTop: Spacing.md,
+    flexDirection: "row",
+    justifyContent: "space-between",
+    alignItems: "center",
+    backgroundColor: Colors.primary,
+    padding: Spacing.md,
+    borderRadius: Radius.medium,
+    marginBottom: Spacing.md,
+    marginTop: Spacing.md,
   },
 
   filterButtonText: {
@@ -331,7 +325,7 @@ export const commonStyles = StyleSheet.create({
     marginTop: Spacing.sm,
   },
   cookingTimeContainer: {
-  marginTop: Spacing.md,
+    marginTop: Spacing.md,
   },
 
   cookingTimeHeader: {
@@ -356,11 +350,11 @@ export const commonStyles = StyleSheet.create({
     justifyContent: "space-between",
   },
   profileTabs: {
-  flexDirection: "row",
-  backgroundColor: Colors.primaryLight,
-  borderRadius: Radius.medium,
-  padding: Spacing.xs,
-  marginBottom: Spacing.lg,
+    flexDirection: "row",
+    backgroundColor: Colors.primaryLight,
+    borderRadius: Radius.medium,
+    padding: Spacing.xs,
+    marginBottom: Spacing.lg,
   },
 
   profileTab: {
