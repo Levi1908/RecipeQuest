@@ -96,12 +96,18 @@ export const commonStyles = StyleSheet.create({
 
   backButton: {
     position: "absolute",
-    top: 50,
+    top: 20,
     left: 25,
     backgroundColor: Colors.surface,
     borderRadius: Radius.round,
   },
-
+  newRecipeBackButton: {
+    position: "absolute",
+    top: 3,
+    left: 0,
+    backgroundColor: Colors.surface,
+    borderRadius: Radius.round,
+  },
   deleteRecipeButton: {
     backgroundColor: Colors.background,
     borderColor: Colors.danger,
@@ -149,11 +155,11 @@ export const commonStyles = StyleSheet.create({
     color: Colors.textSecondary,
   },
   errorText: {
-    position: "absolute",
-    top: 90,
-    left: 25,
-    fontSize: FontSizes.regular,
+    flex: 1,
+    fontSize: FontSizes.small,
     color: Colors.danger,
+    fontWeight: "500",
+    lineHeight: 20,
   },
   confirmationText: {
     fontSize: FontSizes.regular,
@@ -562,5 +568,35 @@ export const commonStyles = StyleSheet.create({
     fontSize: FontSizes.small,
     color: Colors.textSecondary,
     marginBottom: Spacing.xs,
+  },
+  errorContainer: {
+    flexDirection: "row",
+    alignItems: "center",
+    backgroundColor: "#FCEBE9",
+    borderWidth: 1,
+    borderColor: "#EBC5C1",
+    borderRadius: Radius.medium,
+    padding: Spacing.md,
+    gap: Spacing.sm,
+    marginBottom: Spacing.md,
+  },
+  successContainer: {
+    flexDirection: "row",
+    alignItems: "center",
+    backgroundColor: "#E8F2E9",
+    borderWidth: 1,
+    borderColor: "#C5DDC8",
+    borderRadius: Radius.medium,
+    padding: Spacing.md,
+    gap: Spacing.sm,
+    marginBottom: Spacing.md,
+  },
+
+  successText: {
+    flex: 1,
+    fontSize: FontSizes.small,
+    color: Colors.success,
+    fontWeight: "500",
+    lineHeight: 20,
   },
 });

@@ -1,3 +1,4 @@
+import { ErrorMessage } from "@/components/ErrorMessage";
 import { AuthContext } from "@/contexts/AuthContext";
 import { supabase } from "@/lib/supabase";
 import { commonStyles } from "@/styles/commonStyles";
@@ -103,7 +104,7 @@ export default function EditProfile() {
         maxLength={30}
       />
 
-      {error ? <Text style={commonStyles.text}>{error}</Text> : null}
+      <ErrorMessage message={error} />
 
       <Pressable
         style={[commonStyles.button, isSaving && { opacity: 0.5 }]}
